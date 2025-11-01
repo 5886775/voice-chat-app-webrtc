@@ -1,0 +1,24 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+buildscript {
+    ext.kotlin_version = '1.2.51' // Compatible with AGP 3.0.1 and Gradle 4.4.1
+    repositories {
+        google()
+        jcenter() // Use jcenter for older AGP versions
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.0.1' // Compatible with Gradle 4.4.1
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        classpath 'com.google.gms:google-services:4.4.0' // Firebase plugin
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        jcenter()
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
